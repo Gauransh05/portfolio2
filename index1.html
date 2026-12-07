@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gauransh Modi | Web Developer Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Hero photo card  */
+    .photo-card{max-width:360px;margin:0 auto;padding:12px}
+    .photo-frame{position:relative;display:grid;place-items:center;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,#8b5cf6,#ff6b8b)}
+    .photo-frame::before{content:"GM";font-family:'Syne',sans-serif;font-weight:800;font-size:4.5rem;color:#150b2e}
+    .photo-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+    .photo-card figcaption{display:flex;flex-direction:column;gap:2px;padding:14px 6px 4px}
+    .photo-card figcaption strong{font-family:'Syne',sans-serif;font-size:1.1rem}
+    @media (max-width:991.98px){.photo-card{max-width:300px}}
+  </style>
+</head>
+<body>
+
+<div class="blob b1"></div><div class="blob b2"></div>
+
+<!-- ========== NAVBAR  ========== -->
+<nav class="navbar navbar-expand-lg fixed-top" id="nav">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#home">GM<span class="dot"></span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ========== HOME ========== -->
+<header class="hero" id="home">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7 order-2 order-lg-1">
+        <p class="muted mb-1" style="font-size: 20px;">Hi, I'm</p>
+        <h1 style="font-family:poppins ;">Gauransh Modi</h1>
+        <p class="hero-sub">Aspiring web developer building <span id="typed" class="typed"></span></p>
+        <p class="muted hero-text">I'm a student learning HTML, CSS, Bootstrap and JavaScript, and I make small projects to practise every day.</p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a href="icons/resume.pdf" class="btn btn-grad">Download CV</a>
+          <a href="#contact" class="btn btn-ghost">Contact me</a>
+        </div>
+      </div>
+      <!--  photo card -->
+      <div class="col-lg-5 order-1 order-lg-2">
+        <figure class="photo-card glass">
+          <div class="photo-frame">
+            <img src="icons/modi.png" alt="Portrait of Gauransh Modi" width="480" height="600" decoding="async" onerror="this.remove()">
+          </div>
+        </figure>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ========== ABOUT ========== -->
+<section class="section" id="about">
+  <div class="container">
+    <h2 class="title" style="font-family:popins">About Me</h2>
+    <div class="row g-4">
+      <div class="col-lg-6 reveal">
+        <p>I'm Gauransh Modi, a student who loves building things for the web. I started with HTML and CSS,Bootstrap and now I'm learning JavaScript and React to make pages that look good on every screen.</p>
+        <p class="muted">I learn best by building, so every new topic becomes a small project. I want to turn this habit into a career as a web developer.</p>
+        <a href="#contact" class="btn btn-grad mt-2">Say hello</a>
+      </div>
+      <div class="col-lg-6">
+        <div class="row g-3">
+          <div class="col-sm-6 reveal" data-delay="100"><div class="glass"><h3 class="h5">Learning now</h3><p class="mb-0 muted">JavaScript and responsive design</p></div></div>
+          <div class="col-sm-6 reveal" data-delay="200"><div class="glass"><h3 class="h5">My goal</h3><p class="mb-0 muted">Become a professional web developer</p></div></div>
+          <div class="col-12 reveal" data-delay="300"><div class="glass"><h3 class="h5">Up next</h3><p class="mb-0 muted">Git, GitHub and a JavaScript framework</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== EDUCATION ========== -->
+<section class="section" id="education">
+  <div class="container">
+    <h2 class="title" style="font-family:popins">Education</h2>
+    
+    <div class="row g-4">
+      <div class="col-lg-4 reveal"><div class="glass"><span class="year">2024 - Present</span><h3 class="h5">Bachelor's Degree</h3><p class="mb-0 muted">I'm a student of 3rd year 5th semester from <a class="mb-0 muted fw-bold" href="https://starinfotechcollege.com/" target="_blank" rel="noopener">Star Infotech College Ajmer</a> affilated by MDS University and pursuing Bachelor's of Computer Application.</p></div></div>
+      <div class="col-lg-4 reveal" data-delay="150"><div class="glass"><span class="year">2022 - 2024</span><h3 class="h5">Senior Secondary Degree</h3><p class="mb-0 muted">Completed my schooling from Mathura prasad gulab devi Sr. Sec. School, Ajmer. I passed 11th and 12th in Commerce stream.</p></div></div>
+      <div class="col-lg-4 reveal" data-delay="300"><div class="glass"><span class="year">2021 - 2022</span><h3 class="h5">Secondary Degree</h3><p class="mb-0 muted">Completed my 10th grade from Jawahar Sr. Sec. School, Ajmer from RBSE Board .</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SKILLS ========== -->
+<section class="section" id="skills">
+  <div class="container">
+    <h2 class="title" style="font-family:popins">Skills</h2>
+    
+    <div class="row row-cols-2 row-cols-md-4 row-cols-lg-5 g-3 text-center justify-content-center">
+      <div class="col reveal"><div class="glass skill"><div class="ring" data-p="85"><img src="icons/html5.svg" alt="HTML5 logo" width="40" height="40"></div><h3>HTML</h3><span class="muted">85%</span></div></div>
+      <div class="col reveal" data-delay="100"><div class="glass skill"><div class="ring" data-p="75"><img src="icons/css3.svg" alt="CSS3 logo" width="40" height="40"></div><h3>CSS</h3><span class="muted">75%</span></div></div>
+      <div class="col reveal" data-delay="200"><div class="glass skill"><div class="ring" data-p="50"><img src="icons/bootstrap.svg" alt="Bootstrap logo" width="40" height="40"></div><h3>Bootstrap</h3><span class="muted">50%</span></div></div>
+      <div class="col reveal" data-delay="300"><div class="glass skill"><div class="ring" data-p="50"><img src="icons/javascript.svg" alt="JavaScript logo" width="40" height="40"></div><h3>JavaScript</h3><span class="muted">50%</span></div></div>
+      <div class="col reveal" data-delay="400"><div class="glass skill"><div class="ring" data-p="40"><img src="icons/canva.svg" alt="Git logo" width="40" height="40"></div><h3>Canva</h3><span class="muted">40%</span></div></div>
+      <div class="col reveal"><div class="glass skill"><div class="ring" data-p="40"><img src="icons/github.svg" class="invert" alt="GitHub logo" width="40" height="40"></div><h3>GitHub</h3><span class="muted">40%</span></div></div>
+      <div class="col reveal" data-delay="100"><div class="glass skill"><div class="ring" data-p="80"><img src="icons/claude.svg" alt="Claude logo" width="40" height="40"></div><h3>Claude</h3><span class="muted">80%</span></div></div>
+      <div class="col reveal" data-delay="200"><div class="glass skill"><div class="ring" data-p="65"><img src="icons/mysql.svg" alt="MySql logo" width="40" height="40"></div><h3>MySql</h3><span class="muted">65%</span></div></div>
+      <div class="col reveal" data-delay="300"><div class="glass skill"><span class="tag">Learning</span><div class="ring" data-p="25"><img src="icons/wordpress.svg" alt="Wordpress logo" width="40" height="40"></div><h3>Wordpress</h3><span class="muted">25%</span></div></div>
+      <div class="col reveal" data-delay="400"><div class="glass skill"><span class="tag">Learning</span><div class="ring" data-p="20"><img src="icons/python.svg" alt="Python logo" width="40" height="40"></div><h3>Python</h3><span class="muted">20%</span></div></div>
+    </div>
+   
+  </div>
+</section>
+
+<!-- ========== PROJECTS ========== -->
+<section class="section" id="projects">
+  <div class="container">
+    <h2 class="title" style="font-family:popins">Projects</h2>
+   
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="glass project">
+          <div class="thumb" style="--a:#8b5cf6;--b:#ff6b8b"><span>&lt;/&gt;</span></div>
+          <h3 class="h5">Expenses Dashboard</h3>
+          <p class="muted">Track and manage your daily expenses with this simple yet effective calculator.</p>
+          <div class="chips mb-3"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
+          <a href="https://gauransh05.github.io/p2/" class="btn btn-sm btn-grad">Live demo</a> 
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal" data-delay="150">
+        <div class="glass project">
+          <div class="thumb" style="--a:#ff6b8b;--b:#ffb86b"><span>✓ To-do</span></div>
+          <h3 class="h5">To-Do List App</h3>
+          <p class="muted">Add, complete and delete tasks. Tasks are saved in the browser with localStorage.</p>
+          <div class="chips mb-3"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JS</span></div>
+          <a href="https://gauransh05.github.io/Murmur/" class="btn btn-sm btn-grad">Live demo</a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal" data-delay="300">
+        <div class="glass project">
+          <div class="thumb" style="--a:#38bdf8;--b:#8b5cf6"><span>24°</span></div>
+          <h3 class="h5">Weather App</h3>
+          <p class="muted">Type a city name and see its current weather using a free weather API.</p>
+          <div class="chips mb-3"><span class="chip">Bootstrap</span><span class="chip">JS</span><span class="chip">API</span></div>
+          <a href="https://gauransh05.github.io/Weather-App/" class="btn btn-sm btn-grad">Live demo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="section" id="contact">
+  <div class="container">
+    <h2 class="title" style="font-family:popins">Contact</h2>
+    <div class="row g-5">
+      <div class="col-lg-5 reveal">
+        <p>Want to work together, give feedback or just say hi? Send me a message.</p>
+       
+        <ul class="list-unstyled links">
+          <li><a href="mailto:gauranshmodi19@gmail.com">gauranshmodi19@gmail.com</a></li>
+          <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-7 reveal" data-delay="150">
+       <form id="form" class="glass" action="https://formspree.io/f/mwllppwd" method="POST" novalidate>
+  <input type="text" name="_gotcha" class="d-none" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <input type="hidden" name="_subject" value="New message from my portfolio">
+  <div class="mb-3"><label for="name" class="form-label">Name</label><input type="text" class="form-control" id="name" name="name" required><div class="invalid-feedback">Please enter your name.</div></div>
+  <div class="mb-3"><label for="email" class="form-label">Email</label><input type="email" class="form-control" id="email" name="email" required><div class="invalid-feedback">Please enter a valid email address.</div></div>
+  <div class="mb-3"><label for="message" class="form-label">Message</label><textarea class="form-control" id="message" name="message" rows="4" required></textarea><div class="invalid-feedback">Please write a message.</div></div>
+  <button type="submit" class="btn btn-grad">Send message</button>
+  <div id="sent" class="alert alert-success mt-3 mb-0 d-none" role="alert">Thanks! Your message has been sent. I’ll reply soon.</div>
+  <div id="failed" class="alert alert-danger mt-3 mb-0 d-none" role="alert">Sorry, your message couldn’t be sent. Please try again later.</div>
+</form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer"><div class="container">&copy; <span id="year"></span> Gauransh Modi. Built with HTML, CSS, Bootstrap and JavaScript.</div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
